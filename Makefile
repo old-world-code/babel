@@ -42,3 +42,7 @@ link:
 
 clean:
 	rm -rf $(O) $(L) $(E)
+
+
+.PHONY: db
+db: ; @cat -- README.md
